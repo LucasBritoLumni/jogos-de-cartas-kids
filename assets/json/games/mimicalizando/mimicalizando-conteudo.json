@@ -1,0 +1,58 @@
+{
+    "data": [
+        {
+            "id": 1,
+            "titulo": "Leão",
+            "imagem": "",
+            "dica": "Rei da selva",
+            "pontos": 10,   
+            "categoriaId": 1,
+            "categoria": "Animais"
+        },
+        {
+            "id": 1,
+            "titulo": "Elefante",
+            "imagem": "",
+            "dica": "Animal grande com tromba",
+            "pontos": 10,
+            "categoriaId": 1,
+            "categoria": "Animais"
+        },
+        {
+            "id": 2,
+            "titulo": "Girafa",
+            "imagem": "",
+            "dica": "Animal com pescoço longo",
+            "pontos": 10,
+            "categoriaId": 1,
+            "categoria": "Animais"
+        },
+        {
+            "id": 3,
+            "titulo": "Médico",
+            "imagem": "",
+            "dica": "Profissional que cuida da saúde",
+            "pontos": 10,
+            "categoriaId": 2,
+            "categoria": "Profissões"
+        },
+        {
+            "id": 4,
+            "titulo": "Professor",
+            "imagem": "",
+            "dica": "Profissional que ensina",
+            "pontos": 10,
+            "categoriaId": 2,
+            "categoria": "Profissões"
+        },
+        {
+            "id": 5,
+            "titulo": "Engenheiro",
+            "imagem": "",
+            "dica": "Profissional que projeta e constrói",
+            "pontos": 10,
+            "categoriaId": 2,
+            "categoria": "Profissões"
+        }
+    ]
+}

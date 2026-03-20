@@ -1,0 +1,52 @@
+{
+    "data": [
+        {
+            "id": 1,
+            "titulo": "Leão",
+            "imagem": "",
+            "pontos": 1,
+            "categoriaId": 1,
+            "categoria": "Animais"
+        },
+        {
+            "id": 1,
+            "titulo": "Elefante",
+            "imagem": "",
+            "pontos": 1,
+            "categoriaId": 1,
+            "categoria": "Animais"
+        },
+        {
+            "id": 2,
+            "titulo": "Girafa",
+            "imagem": "",
+            "pontos": 1,
+            "categoriaId": 1,
+            "categoria": "Animais"
+        },
+        {
+            "id": 3,
+            "titulo": "Médico",
+            "imagem": "",
+            "pontos": 1,
+            "categoriaId": 2,
+            "categoria": "Profissões"
+        },
+        {
+            "id": 4,
+            "titulo": "Professor",
+            "imagem": "",
+            "pontos": 1,
+            "categoriaId": 2,
+            "categoria": "Profissões"
+        },
+        {
+            "id": 5,
+            "titulo": "Engenheiro",
+            "imagem": "",
+            "pontos": 1,
+            "categoriaId": 2,
+            "categoria": "Profissões"
+        }
+    ]
+}

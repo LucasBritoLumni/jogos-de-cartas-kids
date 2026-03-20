@@ -1,0 +1,76 @@
+{
+  "categorias": [
+    {
+      "id": 1,
+      "nome": "Conhecimentos Gerais",
+      "icone": "0xe3b0",
+      "cor": "#2196F3",
+      "isPremium": false,
+      "quantidade": 20,
+      "descricao": "Perguntas variadas sobre diversos temas"
+    },
+    {
+      "id": 2,
+      "nome": "Ciências",
+      "icone": "0xe3b0",
+      "cor": "#4CAF50",
+      "isPremium": false,
+      "quantidade": 15,
+      "descricao": "Perguntas sobre o mundo científico"
+    },
+    {
+      "id": 3,
+      "nome": "Geografia",
+      "icone": "0xe3b0",
+      "cor": "#FF9800",
+      "isPremium": false,
+      "quantidade": 15,
+      "descricao": "Perguntas sobre países, capitais e curiosidades geográficas"
+    },
+    {
+      "id": 4,
+      "nome": "História",
+      "icone": "0xe3b0",
+      "cor": "#9C27B0",
+      "isPremium": false,
+      "quantidade": 15,
+      "descricao": "Perguntas sobre eventos históricos importantes"
+    },
+    {
+      "id": 5,
+      "nome": "Matemática",
+      "icone": "0xe3b0",
+      "cor": "#F44336",
+      "isPremium": false,
+      "quantidade": 10,
+      "descricao": "Desafios matemáticos divertidos"
+    },
+    {
+      "id": 6,
+      "nome": "Esportes",
+      "icone": "0xe3b0",
+      "cor": "#03A9F4",
+      "isPremium": true,
+      "quantidade": 10,
+      "descricao": "Perguntas sobre diversos esportes e atletas"
+    },
+    {
+      "id": 7,
+      "nome": "Animais",
+      "icone": "0xe3b0",
+      "cor": "#8BC34A",
+      "isPremium": true,
+      "quantidade": 15,
+      "descricao": "Perguntas sobre o mundo animal"
+    },
+    {
+      "id": 8,
+      "nome": "Tecnologia",
+      "icone": "0xe3b0",
+      "cor": "#607D8B",
+      "isPremium": true,
+      "quantidade": 10,
+      "descricao": "Perguntas sobre computadores, internet e invenções tecnológicas"
+    }
+  ]
+} 

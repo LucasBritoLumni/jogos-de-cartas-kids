@@ -1,0 +1,109 @@
+{
+  "palavras": [
+    {
+      "id": 1,
+      "categoria": "Animais",
+      "palavra": "Leão",
+      "dica": "Rei da selva",
+      "isPremium": false
+    },
+    {
+      "id": 2,
+      "categoria": "Animais",
+      "palavra": "Elefante",
+      "dica": "Animal grande com tromba",
+      "isPremium": false
+    },
+    {
+      "id": 3,
+      "categoria": "Animais",
+      "palavra": "Girafa",
+      "dica": "Animal com pescoço longo",
+      "isPremium": false
+    },
+    {
+      "id": 4,
+      "categoria": "Profissões",
+      "palavra": "Médico",
+      "dica": "Profissional que cuida da saúde",
+      "isPremium": false
+    },
+    {
+      "id": 5,
+      "categoria": "Profissões",
+      "palavra": "Bombeiro",
+      "dica": "Profissional que apaga incêndios",
+      "isPremium": false
+    },
+    {
+      "id": 6,
+      "categoria": "Profissões",
+      "palavra": "Professor",
+      "dica": "Profissional que ensina",
+      "isPremium": false
+    },
+    {
+      "id": 7,
+      "categoria": "Objetos",
+      "palavra": "Cadeira",
+      "dica": "Objeto para sentar",
+      "isPremium": false
+    },
+    {
+      "id": 8,
+      "categoria": "Objetos",
+      "palavra": "Mesa",
+      "dica": "Objeto para colocar coisas",
+      "isPremium": false
+    },
+    {
+      "id": 9,
+      "categoria": "Objetos",
+      "palavra": "Telefone",
+      "dica": "Objeto para falar com pessoas",
+      "isPremium": false
+    },
+    {
+      "id": 10,
+      "categoria": "Filmes",
+      "palavra": "Homem-Aranha",
+      "dica": "Super-herói que escala paredes",
+      "isPremium": true
+    },
+    {
+      "id": 11,
+      "categoria": "Filmes",
+      "palavra": "Batman",
+      "dica": "Super-herói que usa capa preta",
+      "isPremium": true
+    },
+    {
+      "id": 12,
+      "categoria": "Desenhos",
+      "palavra": "Mickey Mouse",
+      "dica": "Rato famoso da Disney",
+      "isPremium": true
+    },
+    {
+      "id": 13,
+      "categoria": "Desenhos",
+      "palavra": "Pikachu",
+      "dica": "Pokémon amarelo que solta raios",
+      "isPremium": true
+    },
+    {
+      "id": 14,
+      "categoria": "Jogos",
+      "palavra": "Minecraft",
+      "dica": "Jogo de construir com blocos",
+      "isPremium": true
+    },
+    {
+      "id": 15,
+      "categoria": "Jogos",
+      "palavra": "Fortnite",
+      "dica": "Jogo de batalha real",
+      "isPremium": true
+    }
+  ]
+} 

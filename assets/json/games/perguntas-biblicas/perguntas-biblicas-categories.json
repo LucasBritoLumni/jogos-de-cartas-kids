@@ -1,0 +1,58 @@
+{
+  "categorias": [
+    {
+      "id": 1,
+      "nome": "Antigo Testamento",
+      "descricao": "Perguntas sobre o Antigo Testamento",
+      "quantidade": 15,
+      "icone": "0xe3b0",
+      "cor": "#FF5722",
+      "isPremium": false
+    },
+    {
+      "id": 2,
+      "nome": "Novo Testamento",
+      "descricao": "Perguntas sobre o Novo Testamento",
+      "quantidade": 15,
+      "icone": "0xe3b0",
+      "cor": "#2196F3",
+      "isPremium": false
+    },
+    {
+      "id": 3,
+      "nome": "Personagens Bíblicos",
+      "descricao": "Perguntas sobre personagens da Bíblia",
+      "quantidade": 15,
+      "icone": "0xe3b0",
+      "cor": "#4CAF50",
+      "isPremium": false
+    },
+    {
+      "id": 4,
+      "nome": "Parábolas de Jesus",
+      "descricao": "Perguntas sobre as parábolas de Jesus",
+      "quantidade": 10,
+      "icone": "0xe3b0",
+      "cor": "#9C27B0",
+      "isPremium": true
+    },
+    {
+      "id": 5,
+      "nome": "Milagres",
+      "descricao": "Perguntas sobre milagres na Bíblia",
+      "quantidade": 10,
+      "icone": "0xe3b0",
+      "cor": "#FF9800",
+      "isPremium": true
+    },
+    {
+      "id": 6,
+      "nome": "Profetas e Profecia",
+      "descricao": "Perguntas sobre profetas e profecias",
+      "quantidade": 10,
+      "icone": "0xe3b0",
+      "cor": "#E91E63",
+      "isPremium": true
+    }
+  ]
+} 

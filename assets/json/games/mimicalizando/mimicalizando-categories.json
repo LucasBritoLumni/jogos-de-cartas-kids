@@ -1,0 +1,58 @@
+{
+    "categorias": [
+      {
+        "id": 1,
+        "nome": "Animais",
+        "descricao": "Animais",
+        "quantidade": 10,
+        "icone": "0xe3b0",
+        "cor": "#FF5722",
+        "isPremium": false
+      },
+      {
+        "id": 2,
+        "nome": "Profissões",
+        "descricao": "Profissões",
+        "quantidade": 10,
+        "icone": "0xe3b0",
+        "cor": "#2196F3",
+        "isPremium": false
+      },
+      {
+        "id": 3,
+        "nome": "Objetos",
+        "descricao": "Objetos",
+        "quantidade": 10,
+        "icone": "0xe3b0",
+        "cor": "#4CAF50",
+        "isPremium": false
+      },
+      {
+        "id": 4,
+        "nome": "Filmes",
+        "descricao": "Filmes",
+        "quantidade": 10,
+        "icone": "0xe3b0",
+        "cor": "#9C27B0",
+        "isPremium": true
+      },
+      {
+        "id": 5,
+        "nome": "Desenhos",
+        "descricao": "Desenhos",
+        "quantidade": 10,
+        "icone": "0xe3b0",
+        "cor": "#FF9800",
+        "isPremium": true
+      },
+      {
+        "id": 6,
+        "nome": "Jogos",
+        "descricao": "Jogos",
+        "quantidade": 10,
+        "icone": "0xe3b0",
+        "cor": "#E91E63",
+        "isPremium": true
+      }
+    ]
+  } 

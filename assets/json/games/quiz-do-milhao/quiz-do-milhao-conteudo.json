@@ -1,0 +1,213 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "pergunta": "Qual é a capital do Brasil?",
+      "alternativas": ["Brasília", "Rio de Janeiro", "São Paulo", "Salvador"],
+      "respostaCorreta": 0,
+      "pontos": 1000,
+      "categoriaId": 3,
+      "categoria": "Geografia",
+      "nivel": "easy",
+      "explicacao": "Brasília é a capital federal do Brasil desde 21 de abril de 1960."
+    },
+    {
+      "id": 2,
+      "pergunta": "Qual é o maior planeta do Sistema Solar?",
+      "alternativas": ["Júpiter", "Saturno", "Terra", "Urano"],
+      "respostaCorreta": 0,
+      "pontos": 1000,
+      "categoriaId": 2,
+      "categoria": "Ciências",
+      "nivel": "easy"
+    },
+    {
+      "id": 3,
+      "pergunta": "Quanto é 8 x 7?",
+      "alternativas": ["56", "54", "64", "48"],
+      "respostaCorreta": 0,
+      "pontos": 1000,
+      "categoriaId": 5,
+      "categoria": "Matemática",
+      "nivel": "easy"
+    },
+    {
+      "id": 4,
+      "pergunta": "Quem pintou a Mona Lisa?",
+      "alternativas": ["Leonardo da Vinci", "Vincent van Gogh", "Pablo Picasso", "Michelangelo"],
+      "respostaCorreta": 0,
+      "pontos": 1000,
+      "categoriaId": 4,
+      "categoria": "História",
+      "nivel": "easy",
+      "explicacao": "Leonardo da Vinci pintou a Mona Lisa entre 1503 e 1506."
+    },
+    {
+      "id": 5,
+      "pergunta": "Qual é o maior oceano do mundo?",
+      "alternativas": ["Oceano Pacífico", "Oceano Atlântico", "Oceano Índico", "Oceano Ártico"],
+      "respostaCorreta": 0,
+      "pontos": 1000,
+      "categoriaId": 3,
+      "categoria": "Geografia",
+      "nivel": "easy"
+    },
+    {
+      "id": 6,
+      "pergunta": "Qual é o resultado de 15 + 26?",
+      "alternativas": ["41", "42", "40", "39"],
+      "respostaCorreta": 0,
+      "pontos": 1000,
+      "categoriaId": 5,
+      "categoria": "Matemática",
+      "nivel": "easy"
+    },
+    {
+      "id": 7,
+      "pergunta": "Qual é o animal terrestre mais rápido do mundo?",
+      "alternativas": ["Guepardo", "Leão", "Tigre", "Cavalo"],
+      "respostaCorreta": 0,
+      "pontos": 1000,
+      "categoriaId": 7,
+      "categoria": "Animais",
+      "nivel": "easy",
+      "explicacao": "O guepardo pode atingir velocidades de até 115 km/h em corridas curtas."
+    },
+    {
+      "id": 8,
+      "pergunta": "Qual desses inventos não foi criado por Thomas Edison?",
+      "alternativas": ["Telefone", "Lâmpada elétrica", "Fonógrafo", "Projetor de filmes"],
+      "respostaCorreta": 0,
+      "pontos": 5000,
+      "categoriaId": 8,
+      "categoria": "Tecnologia",
+      "nivel": "medium",
+      "explicacao": "O telefone foi inventado por Alexander Graham Bell, não por Thomas Edison."
+    },
+    {
+      "id": 9,
+      "pergunta": "Quem foi o primeiro presidente do Brasil?",
+      "alternativas": ["Marechal Deodoro da Fonseca", "Dom Pedro I", "Getúlio Vargas", "Juscelino Kubitschek"],
+      "respostaCorreta": 0,
+      "pontos": 5000,
+      "categoriaId": 4,
+      "categoria": "História",
+      "nivel": "medium"
+    },
+    {
+      "id": 10,
+      "pergunta": "Qual é o segundo planeta do Sistema Solar?",
+      "alternativas": ["Vênus", "Marte", "Mercúrio", "Terra"],
+      "respostaCorreta": 0,
+      "pontos": 5000,
+      "categoriaId": 2,
+      "categoria": "Ciências",
+      "nivel": "medium"
+    },
+    {
+      "id": 11,
+      "pergunta": "Qual o esporte mais popular no Brasil?",
+      "alternativas": ["Futebol", "Vôlei", "Basquete", "Natação"],
+      "respostaCorreta": 0,
+      "pontos": 5000,
+      "categoriaId": 6,
+      "categoria": "Esportes",
+      "nivel": "medium"
+    },
+    {
+      "id": 12,
+      "pergunta": "Quem escreveu 'Dom Quixote'?",
+      "alternativas": ["Miguel de Cervantes", "William Shakespeare", "Jorge Luis Borges", "Machado de Assis"],
+      "respostaCorreta": 0,
+      "pontos": 10000,
+      "categoriaId": 1,
+      "categoria": "Conhecimentos Gerais",
+      "nivel": "medium",
+      "explicacao": "Miguel de Cervantes escreveu 'Dom Quixote' em 1605 (primeira parte) e 1615 (segunda parte)."
+    },
+    {
+      "id": 13,
+      "pergunta": "Qual é o maior deserto do mundo?",
+      "alternativas": ["Antártida", "Saara", "Atacama", "Gobi"],
+      "respostaCorreta": 0,
+      "pontos": 10000,
+      "categoriaId": 3,
+      "categoria": "Geografia",
+      "nivel": "hard",
+      "explicacao": "A Antártida é considerada um deserto devido à baixa precipitação, e é maior que o deserto do Saara."
+    },
+    {
+      "id": 14,
+      "pergunta": "Qual é o número atômico do oxigênio?",
+      "alternativas": ["8", "6", "10", "16"],
+      "respostaCorreta": 0,
+      "pontos": 10000,
+      "categoriaId": 2,
+      "categoria": "Ciências",
+      "nivel": "hard"
+    },
+    {
+      "id": 15,
+      "pergunta": "Qual o valor de π (pi) arredondado para duas casas decimais?",
+      "alternativas": ["3,14", "3,16", "3,12", "3,18"],
+      "respostaCorreta": 0,
+      "pontos": 10000,
+      "categoriaId": 5,
+      "categoria": "Matemática",
+      "nivel": "hard"
+    },
+    {
+      "id": 16,
+      "pergunta": "Quem foi o primeiro homem a pisar na lua?",
+      "alternativas": ["Neil Armstrong", "Buzz Aldrin", "Yuri Gagarin", "Alan Shepard"],
+      "respostaCorreta": 0,
+      "pontos": 50000,
+      "categoriaId": 4,
+      "categoria": "História",
+      "nivel": "hard",
+      "explicacao": "Neil Armstrong foi o primeiro homem a pisar na lua em 20 de julho de 1969, na missão Apollo 11."
+    },
+    {
+      "id": 17,
+      "pergunta": "Qual é o menor país do mundo em área territorial?",
+      "alternativas": ["Vaticano", "Mônaco", "Nauru", "San Marino"],
+      "respostaCorreta": 0,
+      "pontos": 50000,
+      "categoriaId": 3,
+      "categoria": "Geografia",
+      "nivel": "hard"
+    },
+    {
+      "id": 18,
+      "pergunta": "Qual é o ponto mais profundo do oceano?",
+      "alternativas": ["Fossa das Marianas", "Fossa de Java", "Fossa de Porto Rico", "Fossa das Sandwich do Sul"],
+      "respostaCorreta": 0,
+      "pontos": 100000,
+      "categoriaId": 2,
+      "categoria": "Ciências",
+      "nivel": "hard",
+      "explicacao": "A Fossa das Marianas, no Oceano Pacífico, tem quase 11 km de profundidade."
+    },
+    {
+      "id": 19,
+      "pergunta": "Quem é considerado o pai da computação?",
+      "alternativas": ["Alan Turing", "Bill Gates", "Steve Jobs", "Charles Babbage"],
+      "respostaCorreta": 0,
+      "pontos": 100000,
+      "categoriaId": 8,
+      "categoria": "Tecnologia",
+      "nivel": "hard"
+    },
+    {
+      "id": 20,
+      "pergunta": "Qual é a velocidade da luz no vácuo?",
+      "alternativas": ["299.792.458 m/s", "300.000.000 m/s", "199.792.458 m/s", "350.000.000 m/s"],
+      "respostaCorreta": 0,
+      "pontos": 1000000,
+      "categoriaId": 2,
+      "categoria": "Ciências",
+      "nivel": "hard",
+      "explicacao": "A velocidade da luz no vácuo é de aproximadamente 299.792.458 metros por segundo."
+    }
+  ]
+} 

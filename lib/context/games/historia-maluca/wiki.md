@@ -1,0 +1,1 @@
+Aqui, vai aparecer uma palavra, e a pessoa tem que contar uma historia com essa palavra quando ela falar a palavra, ela clia no botão de continuar, dai vai aparecer outra plavra ai ela passa o celular para outra pessoa e a outra pessoa continua a história de onde a anterior parou mas agora ela tem que falar a nova palavra

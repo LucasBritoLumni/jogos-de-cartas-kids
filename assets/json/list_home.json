@@ -1,0 +1,28 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "nome": "Jogos",
+      "descricao": "Acesse todos os jogos feitos pensandos para você e sua família",
+      "level": 1,
+      "qtdFree": 10,
+      "qtdVip": 20,
+      "status": "+ de 10 jogos",
+      "categoriaCor": "#FF5722",
+      "categoriaIcone": "0xe3b0",
+      "route": "/homePageGames"
+    },
+    {
+      "id": 2,
+      "nome": "Hora da Leitura",
+      "descricao": "Acesse todos os livros feitos pensandos para você e sua família",
+      "level": 1,
+      "qtdFree": 0,
+      "qtdVip": 0,
+      "status": "+ de 30 livros",
+      "categoriaCor": "#9C27B0",
+      "categoriaIcone": "0xe3b0",
+      "route": "/homePageBooks"
+    }
+  ]
+}

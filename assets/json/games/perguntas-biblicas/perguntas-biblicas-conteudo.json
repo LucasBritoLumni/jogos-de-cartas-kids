@@ -1,0 +1,262 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "pergunta": "Quem construiu a arca?",
+      "alternativas": ["Noé", "Moisés", "Abraão", "Davi"],
+      "respostaCorreta": 0,
+      "pontos": 10,
+      "categoriaId": 1,
+      "nivel": "easy",
+      "categoria": "Antigo Testamento",
+      "dica": "Foi o único homem considerado justo em sua geração.",
+      "versiculo": "Gênesis 6:14 - 'Faze para ti uma arca de madeira de gofer..'"
+    },
+    {
+      "id": 2,
+      "pergunta": "Quem foi jogado no poço por seus irmãos e depois vendido como escravo?",
+      "alternativas": ["José", "Davi", "Rúben", "Jacó"],
+      "respostaCorreta": 0,
+      "pontos": 10,
+      "categoriaId": 1,
+      "nivel": "easy",
+      "categoria": "Antigo Testamento"
+    },
+    {
+      "id": 3,
+      "pergunta": "Quantas pragas Deus enviou sobre o Egito?",
+      "alternativas": ["7", "10", "12", "3"],
+      "respostaCorreta": 1,
+      "pontos": 10,
+      "categoriaId": 1,
+      "nivel": "medium",
+      "categoria": "Antigo Testamento"
+    },
+    {
+      "id": 4,
+      "pergunta": "Qual foi o primeiro milagre de Jesus registrado na Bíblia?",
+      "alternativas": ["Transformar água em vinho", "Multiplicação dos pães", "Curar um cego", "Ressuscitar Lázaro"],
+      "respostaCorreta": 0,
+      "pontos": 10,
+      "categoriaId": 2,
+      "nivel": "easy",
+      "categoria": "Novo Testamento",
+      "versiculo": "João 2:9 - 'E, quando o mestre-sala provou a água feita vinho...'"
+    },
+    {
+      "id": 5,
+      "pergunta": "Quem negou Jesus três vezes?",
+      "alternativas": ["Pedro", "João", "Judas", "Tiago"],
+      "respostaCorreta": 0,
+      "pontos": 10,
+      "categoriaId": 2,
+      "nivel": "easy",
+      "categoria": "Novo Testamento"
+    },
+    {
+      "id": 6,
+      "pergunta": "Quantos livros compõem o Novo Testamento?",
+      "alternativas": ["27", "39", "66", "12"],
+      "respostaCorreta": 0,
+      "pontos": 10,
+      "categoriaId": 2,
+      "nivel": "medium",
+      "categoria": "Novo Testamento"
+    },
+    {
+      "id": 7,
+      "pergunta": "Quem matou o gigante Golias?",
+      "alternativas": ["Davi", "Sansão", "Salomão", "Josué"],
+      "respostaCorreta": 0,
+      "pontos": 10,
+      "categoriaId": 3,
+      "nivel": "easy",
+      "categoria": "Personagens Bíblicos",
+      "dica": "Ele era um jovem pastor que depois se tornou rei de Israel."
+    },
+    {
+      "id": 8,
+      "pergunta": "Quem foi o homem mais forte da Bíblia?",
+      "alternativas": ["Sansão", "Golias", "Saul", "Davi"],
+      "respostaCorreta": 0,
+      "pontos": 10,
+      "categoriaId": 3,
+      "nivel": "easy",
+      "categoria": "Personagens Bíblicos"
+    },
+    {
+      "id": 9,
+      "pergunta": "Qual profeta foi engolido por um grande peixe?",
+      "alternativas": ["Jonas", "Elias", "Eliseu", "Jeremias"],
+      "respostaCorreta": 0,
+      "pontos": 10,
+      "categoriaId": 3,
+      "nivel": "easy",
+      "categoria": "Personagens Bíblicos"
+    },
+    {
+      "id": 10,
+      "pergunta": "Na parábola do Filho Pródigo, o que o pai fez quando viu o filho voltar?",
+      "alternativas": ["Correu e o abraçou", "Fechou a porta", "Pediu explicações", "Ignorou-o"],
+      "respostaCorreta": 0,
+      "pontos": 10,
+      "categoriaId": 4,
+      "nivel": "medium",
+      "categoria": "Parábolas de Jesus",
+      "versiculo": "Lucas 15:20 - 'E, quando ainda estava longe, seu pai o viu, e se moveu de compaixão, e correndo, lançou-se-lhe ao pescoço e o beijou.'"
+    },
+    {
+      "id": 11,
+      "pergunta": "Na parábola do Bom Samaritano, quem ajudou o homem ferido?",
+      "alternativas": ["Um samaritano", "Um sacerdote", "Um levita", "Um fariseu"],
+      "respostaCorreta": 0,
+      "pontos": 10,
+      "categoriaId": 4,
+      "nivel": "easy",
+      "categoria": "Parábolas de Jesus"
+    },
+    {
+      "id": 12,
+      "pergunta": "Na parábola dos Talentos, o que o senhor fez com o servo que enterrou seu talento?",
+      "alternativas": ["Castigou-o", "Recompensou-o", "Ignorou-o", "Promoveu-o"],
+      "respostaCorreta": 0,
+      "pontos": 10,
+      "categoriaId": 4,
+      "nivel": "medium",
+      "categoria": "Parábolas de Jesus"
+    },
+    {
+      "id": 13,
+      "pergunta": "Que milagre Jesus realizou para alimentar uma multidão de 5 mil pessoas?",
+      "alternativas": ["Multiplicou pães e peixes", "Transformou água em vinho", "Fez chover maná", "Transformou pedras em pão"],
+      "respostaCorreta": 0,
+      "pontos": 10,
+      "categoriaId": 5,
+      "nivel": "easy",
+      "categoria": "Milagres"
+    },
+    {
+      "id": 14,
+      "pergunta": "Que milagre Jesus realizou em Betânia com seu amigo que havia falecido?",
+      "alternativas": ["Ressuscitou Lázaro", "Curou um paralítico", "Expulsou demônios", "Acalmou uma tempestade"],
+      "respostaCorreta": 0,
+      "pontos": 10,
+      "categoriaId": 5,
+      "nivel": "medium",
+      "categoria": "Milagres",
+      "versiculo": "João 11:43-44 - 'E, tendo dito isso, clamou com grande voz: Lázaro, vem para fora! E o defunto saiu...'"
+    },
+    {
+      "id": 15,
+      "pergunta": "Em qual rio Jesus foi batizado?",
+      "alternativas": ["Jordão", "Nilo", "Eufrates", "Tigre"],
+      "respostaCorreta": 0,
+      "pontos": 10,
+      "categoriaId": 5,
+      "nivel": "easy",
+      "categoria": "Milagres"
+    },
+    {
+      "id": 16,
+      "pergunta": "Qual profeta foi arrebatado ao céu em um redemoinho?",
+      "alternativas": ["Elias", "Eliseu", "Isaías", "Ezequiel"],
+      "respostaCorreta": 0,
+      "pontos": 10,
+      "categoriaId": 6,
+      "nivel": "medium",
+      "categoria": "Profetas e Profecia"
+    },
+    {
+      "id": 17,
+      "pergunta": "Qual profeta foi chamado ainda jovem e disse 'Eis-me aqui, envia-me a mim'?",
+      "alternativas": ["Isaías", "Jeremias", "Ezequiel", "Daniel"],
+      "respostaCorreta": 0,
+      "pontos": 15,
+      "categoriaId": 6,
+      "nivel": "hard",
+      "categoria": "Profetas e Profecia",
+      "versiculo": "Isaías 6:8 - 'Depois disto ouvi a voz do Senhor, que dizia: A quem enviarei, e quem há de ir por nós? Então disse eu: Eis-me aqui, envia-me a mim.'"
+    },
+    {
+      "id": 18,
+      "pergunta": "Qual profeta teve a visão do vale de ossos secos?",
+      "alternativas": ["Ezequiel", "Daniel", "Jeremias", "Isaías"],
+      "respostaCorreta": 0,
+      "pontos": 15,
+      "categoriaId": 6,
+      "nivel": "hard",
+      "categoria": "Profetas e Profecia"
+    },
+    {
+      "id": 19,
+      "pergunta": "Quais foram os primeiros discípulos chamados por Jesus?",
+      "alternativas": ["Pedro e André", "Tiago e João", "Mateus e Filipe", "Tomé e Bartolomeu"],
+      "respostaCorreta": 0,
+      "pontos": 10,
+      "categoriaId": 2,
+      "nivel": "medium",
+      "categoria": "Novo Testamento"
+    },
+    {
+      "id": 20,
+      "pergunta": "Quem foi o primeiro rei de Israel?",
+      "alternativas": ["Saul", "Davi", "Salomão", "Samuel"],
+      "respostaCorreta": 0,
+      "pontos": 10,
+      "categoriaId": 1,
+      "nivel": "medium",
+      "categoria": "Antigo Testamento"
+    },
+    {
+      "id": 21,
+      "pergunta": "Quantos dias e noites choveu durante o dilúvio?",
+      "alternativas": ["40", "7", "100", "30"],
+      "respostaCorreta": 0,
+      "pontos": 10,
+      "categoriaId": 1,
+      "nivel": "medium",
+      "categoria": "Antigo Testamento",
+      "versiculo": "Gênesis 7:12 - 'E esteve a chuva sobre a terra quarenta dias e quarenta noites.'"
+    },
+    {
+      "id": 22,
+      "pergunta": "Quem escreveu o livro de Apocalipse?",
+      "alternativas": ["João", "Paulo", "Pedro", "Tiago"],
+      "respostaCorreta": 0,
+      "pontos": 10,
+      "categoriaId": 2,
+      "nivel": "medium",
+      "categoria": "Novo Testamento"
+    },
+    {
+      "id": 23,
+      "pergunta": "Em qual monte Moisés recebeu os Dez Mandamentos?",
+      "alternativas": ["Sinai", "Horebe", "Carmelo", "Tabor"],
+      "respostaCorreta": 0,
+      "pontos": 10,
+      "categoriaId": 1,
+      "nivel": "medium",
+      "categoria": "Antigo Testamento"
+    },
+    {
+      "id": 24,
+      "pergunta": "Qual animal falou com Balaão?",
+      "alternativas": ["Uma jumenta", "Uma serpente", "Um cordeiro", "Um corvo"],
+      "respostaCorreta": 0,
+      "pontos": 15,
+      "categoriaId": 1,
+      "nivel": "hard",
+      "categoria": "Antigo Testamento"
+    },
+    {
+      "id": 25,
+      "pergunta": "Como se chamava o jardim onde Adão e Eva foram colocados?",
+      "alternativas": ["Éden", "Getsêmani", "Paraíso", "Beulá"],
+      "respostaCorreta": 0,
+      "pontos": 10,
+      "categoriaId": 1,
+      "nivel": "easy",
+      "categoria": "Antigo Testamento"
+    }
+  ]
+}

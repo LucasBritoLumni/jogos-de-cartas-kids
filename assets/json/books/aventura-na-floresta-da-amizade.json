@@ -1,0 +1,32 @@
+{
+    "data": [
+        {
+            "id": 1,
+            "nome": "Aventura na Floresta da Amizade",
+            "descricao": "Jogo de mímica para crianças",
+            "status": "disponivel",
+            "imagem": "assets/images/aventuranaflorestadaamizade.png",
+            "audio": "",
+            "paginas": [
+                {
+                    "id": 1,
+                    "imagem": "",
+                    "audio": "",
+                    "texto": "Em uma floresta mágica, viviam três grandes amigos: Carlinhos, o coelhinho rápido; Nino, o esquilo esperto; e Lulu, a corujinha bondosa. Eles brincavam todos os dias, rindo e correndo entre as árvores."
+                },
+                {
+                    "id": 2,
+                    "imagem": "",
+                    "audio": "",
+                    "texto": "Um dia, Carlinhos encontrou uma flor linda e muito rara. Encantado, resolveu pegá-la para levar para casa, mas Lulu alertou: – Carlinhos, se tirarmos a flor, ela não vai crescer mais, e outros amigos não poderão vê-la."
+                },
+                {
+                    "id": 3,
+                    "imagem": "",
+                    "audio": "",
+                    "texto": "Carlinhos pensou, mas insistiu: – É só uma florzinha, Lulu. Não faz mal. Na manhã seguinte, os amigos perceberam que o jardim mágico estava triste. Todas as flores estavam murchas, e os passarinhos não cantavam mais."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,63 @@
+Fluxo do Jogo: Mimicalizando
+
+👥 2. Tela de Jogadores
+	•	Exibe a lista de jogadores salvos localmente.
+	•	Permite:
+	•	Adicionar novo jogador (via modal).
+	•	Campo de nome.
+	•	Escolha de cor (aleatória ou com seletor).
+	•	Editar nome/cor do jogador.
+	•	Excluir jogador.
+	•	⚠️ Regra: só é possível avançar se houver pelo menos 1 jogador cadastrado.
+	•	Botão “Avançar” leva para a tela de seleção de categorias.
+
+    📚 3. Tela de Categorias
+	•	Lista de categorias disponíveis para o jogo selecionado.
+	•	Ex: Filmes, Profissões, Objetos, Animais, Jogos, Desenhos, etc.
+	•	O usuário pode selecionar mais de uma categoria.
+	•	As categorias selecionadas ficam visualmente destacadas.
+	•	Botão “Iniciar Partida” só fica habilitado quando ao menos 1 categoria for selecionada.
+
+🎭 4. Tela do Jogo (Mímica)
+
+🔄 Etapas da Rodada:
+	1.	Exibe o próximo jogador com uma tela como:
+	•	Nome do jogador no centro.
+	•	Dica: mostra apenas a categoria da mímica (ex: “Categoria: Filmes”).
+	•	Botão “Iniciar”.
+	2.	Ao clicar em “Iniciar”:
+	•	O card vira (animação) e revela a mímica (ex: “Homem-Aranha”).
+	•	Mostra dois botões:
+	•	✅ Acertaram
+	•	❌ Errado
+	3.	Se clicar em “Acertaram”:
+	•	Abre modal com a lista de jogadores (exceto quem fez a mímica).
+	•	Usuário seleciona quem acertou.
+	•	Ambos (quem fez + quem acertou) ganham 1 ponto.
+	•	Volta para a etapa 1 com o próximo jogador.
+	4.	Se clicar em “Errado”:
+	•	Jogador da vez perde 1 ponto.
+	•	Avança para o próximo jogador.
+
+🎴 Regras de Partida:
+	•	Cada jogador deve realizar 2 mímicas por partida.
+	•	As mímicas são sorteadas aleatoriamente entre as categorias escolhidas.
+	•	Nenhuma mímica pode se repetir na mesma partida.
+	•	Rodadas seguem em ordem dos jogadores.
+
+🧭 AppBar da Tela do Jogo:
+	•	Botão de voltar (para confirmação antes de sair da partida).
+	•	Ícone de ❌ (close) no topo direito para encerrar a partida a qualquer momento (com confirmação).
+
+🏁 5. Tela de Final de Partida
+	•	Exibe o ranking de pontuação dos jogadores.
+	•	Destaque visual para:
+	•	1º, 2º e 3º lugares (com medalhas ou efeito visual).
+	•	Dois botões:
+	•	🔁 Próxima Partida: reinicia nova partida com os mesmos jogadores e categorias.
+	•	🏠 Encerrar Jogo: retorna para a Home.
+
+
+    Todo o conteúdo deve ser colocado no content/categories.json, content/content.json ...
+
+    Deve conter um ads na tela do jogo abaixo no card da mímica.

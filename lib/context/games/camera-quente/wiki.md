@@ -1,0 +1,1 @@
+há a regra que cada participante precisa segurar a câmera, mirá-la para si e falar “um” antes de passar para o próximo. Quem estiver com a câmera na hora em que a foto for tirada paga uma prenda.
